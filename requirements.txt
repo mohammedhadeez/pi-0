@@ -1,0 +1,7 @@
+# Development dependencies (for CPython testing)
+# Note: PyRevit runs on IronPython in Revit, so these are for local testing/benchmarking
+
+pyrevit>=4.8.0
+# Add other libs as needed, e.g., for data analysis
+pandas
+matplotlib
