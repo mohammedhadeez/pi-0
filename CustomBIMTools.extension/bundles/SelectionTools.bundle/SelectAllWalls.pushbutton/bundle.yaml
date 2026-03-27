@@ -1,0 +1,9 @@
+title: "Select All Walls"
+tooltip: "Select all walls in the current view efficiently"
+author: "mohammedhadeez"
+help_url: ""
+image: ""
+large_image: ""
+context: ["Walls"]
+min_revit_ver: 2018
+max_revit_ver: 2025
