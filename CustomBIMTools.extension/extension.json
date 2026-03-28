@@ -1,0 +1,10 @@
+{
+    "name": "CustomBIMTools",
+    "description": "Curated PyRevit extension for optimized BIM workflows",
+    "author": "mohammedhadeez",
+    "author-url": "https://github.com/mohammedhadeez",
+    "min_revit_ver": 2018,
+    "max_revit_ver": 2025,
+    "engines": ["CPython"],
+    "type": "extension"
+}
